@@ -1,84 +1,84 @@
-# brapi Skills
+# Skills da brapi
 
-Official Agent Skills for [brapi.dev](https://brapi.dev), the Brazilian financial market data API.
+Skills oficiais para agentes da [brapi.dev](https://brapi.dev), a API de dados do mercado financeiro brasileiro.
 
-## What this skill does
+## O que esta skill faz
 
-The `brapi` skill helps AI coding agents and assistants choose and use the right brapi interface:
+A skill `brapi` ajuda agentes de código e assistentes de IA a escolher e usar a interface certa da brapi:
 
-- REST for deterministic market-data requests, dashboards, pipelines, and typed clients.
-- MCP Streamable HTTP for conversational market-data workflows.
-- The focused GPT Action schema for a Custom GPT with fewer than 30 operations.
-- OAuth, Bearer tokens, rate limits, versioning, and safe retry behavior.
-- Field definitions and response interpretation through the brapi dictionary.
-- Quotes, historical prices, dividends, fundamentals, FIIs, structured funds, options, futures, Treasury Direct, currencies, crypto, and Brazilian macro data.
+- REST para consultas determinísticas, dashboards, pipelines e clientes tipados.
+- MCP Streamable HTTP para consultas conversacionais sobre dados do mercado.
+- Schema da GPT Action para um Custom GPT com menos de 30 operações.
+- OAuth, tokens Bearer, limites de uso, versionamento e novas tentativas seguras.
+- Definições de campos e interpretação de respostas pelo dicionário da brapi.
+- Cotações, históricos, dividendos, fundamentos, FIIs, fundos estruturados, opções, futuros, Tesouro Direto, câmbio, cripto e indicadores macroeconômicos do Brasil.
 
-## Install
+## Instalação
 
 ### Claude Code
 
 ```bash
-bunx skills add brapi-dev/brapi-skills
+npx skills add brapi-dev/brapi-skills
 ```
 
 ### Cursor
 
 ```bash
-bunx skills add brapi-dev/brapi-skills
+npx skills add brapi-dev/brapi-skills
 ```
 
 ### Codex
 
 ```bash
-bunx skills add brapi-dev/brapi-skills
+npx skills add brapi-dev/brapi-skills
 ```
 
-The skill activates when a task needs Brazilian financial market data or a brapi integration.
+A skill é ativada quando a tarefa precisa de dados financeiros brasileiros ou de uma integração com a brapi.
 
-## Use the published skill
+## Use a skill publicada
 
-- [Published `SKILL.md`](https://brapi.dev/.well-known/agent-skills/brapi-market-data/SKILL.md) - the machine-readable skill file.
-- [Agent Skills index](https://brapi.dev/.well-known/agent-skills/index.json) - discovery metadata and file digest.
-- [Agent developer guide](https://brapi.dev/developers/llms.txt) - MCP, REST, SDK, and agent entry points.
-- [Developer resources](https://brapi.dev/developers) - integration documentation and tools.
+- [`SKILL.md` publicado](https://brapi.dev/.well-known/agent-skills/brapi-market-data/SKILL.md) - arquivo da skill em formato legível por máquinas.
+- [Índice de Agent Skills](https://brapi.dev/.well-known/agent-skills/index.json) - metadados de descoberta e resumo do arquivo.
+- [Guia para agentes e desenvolvedores](https://brapi.dev/developers/llms.txt) - pontos de entrada para MCP, REST, SDKs e agentes.
+- [Recursos para desenvolvedores](https://brapi.dev/developers) - documentação e ferramentas de integração.
 
-## Reference guides
+## Guias de referência
 
-- [Getting started](skills/brapi/references/getting-started.md) - choose REST, MCP, or GPT Action.
-- [Endpoint map](skills/brapi/references/endpoints.md) - select the v2 endpoint for each data group.
-- [Authentication](skills/brapi/references/authentication.md) - configure tokens, OAuth, and retries.
+- [Primeiros passos](skills/brapi/references/getting-started.md) - escolha REST, MCP ou GPT Action.
+- [Mapa de endpoints](skills/brapi/references/endpoints.md) - escolha o endpoint v2 para cada grupo de dados.
+- [Autenticação](skills/brapi/references/authentication.md) - configure tokens, OAuth e novas tentativas.
 
-## Example prompts
+## Exemplos de pedidos
 
 ```text
-Get the current PETR4 quote from brapi and explain the response fields.
-Build a typed client for the brapi v2 historical prices endpoint.
-Choose between REST and MCP for this market-data workflow.
-Configure a Custom GPT with the brapi GPT Action schema.
-Add rate-limit handling and deprecation checks to this brapi integration.
+Obtenha a cotação atual de PETR4 na brapi e explique os campos da resposta.
+Crie um cliente tipado para o endpoint v2 de preços históricos da brapi.
+Escolha entre REST e MCP para este fluxo de dados de mercado.
+Configure um Custom GPT com o schema da GPT Action da brapi.
+Adicione tratamento de limites de uso e descontinuação a esta integração com a brapi.
 ```
 
-## Official resources
+## Recursos oficiais
 
-- [Agent index](https://brapi.dev/llms.txt)
-- [Developer resources](https://brapi.dev/developers)
-- [OpenAPI contract](https://brapi.dev/openapi.json)
-- [Field dictionary](https://brapi.dev/api/v2/dictionary)
-- [GPT Action schema](https://brapi.dev/swagger/gpt.json)
-- [GPT Action setup](https://brapi.dev/gpt.md)
-- [Authentication](https://brapi.dev/auth.md)
-- [MCP server card](https://brapi.dev/.well-known/mcp/server-card.json)
-- [MCP transport](https://brapi.dev/api/mcp/mcp)
-- [Versioning policy](https://brapi.dev/versioning.md)
+- [Índice para agentes](https://brapi.dev/llms.txt)
+- [Recursos para desenvolvedores](https://brapi.dev/developers)
+- [Contrato OpenAPI](https://brapi.dev/openapi.json)
+- [Dicionário de campos](https://brapi.dev/api/v2/dictionary)
+- [Schema da GPT Action](https://brapi.dev/swagger/gpt.json)
+- [Configuração da GPT Action](https://brapi.dev/gpt.md)
+- [Autenticação](https://brapi.dev/auth.md)
+- [Cartão do servidor MCP](https://brapi.dev/.well-known/mcp/server-card.json)
+- [Transporte MCP](https://brapi.dev/api/mcp/mcp)
+- [Política de versionamento](https://brapi.dev/versioning.md)
 
-## Development
+## Desenvolvimento
 
-Run the local Markdown checks with:
+Execute as verificações locais dos arquivos Markdown:
 
 ```bash
 bun scripts/validate-skills.mjs
 ```
 
-## License
+## Licença
 
-This project uses the [MIT License](LICENSE).
+Este projeto usa a [licença MIT](LICENSE).
