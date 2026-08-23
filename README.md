@@ -2,8 +2,6 @@
 
 Official Agent Skills for [brapi.dev](https://brapi.dev), the Brazilian financial market data API.
 
-> This repository is private while the first public skills release is reviewed.
-
 ## What this skill does
 
 The `brapi` skill helps AI coding agents and assistants choose and use the right brapi interface:
@@ -36,6 +34,13 @@ bunx skills add brapi-dev/brapi-skills
 ```
 
 The skill activates when a task needs Brazilian financial market data or a brapi integration.
+
+## Use the published skill
+
+- [Published `SKILL.md`](https://brapi.dev/.well-known/agent-skills/brapi-market-data/SKILL.md) - the machine-readable skill file.
+- [Agent Skills index](https://brapi.dev/.well-known/agent-skills/index.json) - discovery metadata and file digest.
+- [Agent developer guide](https://brapi.dev/developers/llms.txt) - MCP, REST, SDK, and agent entry points.
+- [Developer resources](https://brapi.dev/developers) - integration documentation and tools.
 
 ## Reference guides
 
