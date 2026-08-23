@@ -22,6 +22,12 @@ Register a public client at `https://brapi.dev/oauth/register`.
 Use authorization code flow with PKCE S256 and the `mcp:read` scope.
 Exchange the code at `https://brapi.dev/oauth/token`.
 
+## MCP sandbox
+
+After the MCP client completes its connection flow, test with `PETR4`, `VALE3`, `MGLU3`, or `ITUB4`.
+MCP can access these sandbox tickers.
+The sandbox symbol allowlist does not replace the authentication required by protected MCP tools.
+
 ## Rate limits
 
 Read `RateLimit-Limit`, `RateLimit-Remaining`, and `RateLimit-Reset`.

@@ -45,5 +45,5 @@ The registration response returns the secret once.
 ## Action behavior
 
 Ask for a quote, historical prices, dividends, fundamentals, FIIs, currencies, crypto, inflation, Selic, or Treasury indicators.
-Use the sandbox tickers before authenticated requests.
+After the OAuth connection is ready, test the Action with `PETR4`, `VALE3`, `MGLU3`, or `ITUB4`.
 The action sends the access token as a Bearer token to protected REST operations.
