@@ -1,0 +1,23 @@
+{
+  "displayName": "brapi",
+  "shortDescription": "巴西 B3 市场数据",
+  "longDescription": "brapi 为 Kimi 提供巴西市场的实时和历史数据：B3 股票、房地产基金（FII）、ETF 和 BDR 的行情与历史价格，股息和 JCP，来自 CVM 披露的财务报表，估值指标和选股器，投资基金，期权，期货，Tesouro Direto 国债，债券，汇率，加密货币，以及 Selic、CDI、IPCA 等宏观数据。所有工具只读取数据。使用 brapi 账户登录；免费套餐每月包含 1,000 次请求。",
+  "developerName": "brapi",
+  "tryPrompts": [
+    "PETR4 现在的价格和股息率是多少？",
+    "比较 ITUB4 和 BBDC4 最近四个季度的营收和净利润",
+    "显示房地产基金 MXRF11 最近六个月的分红"
+  ],
+  "mcpOverrides": {
+    "brapi": {
+      "displayName": "brapi",
+      "description": "读取巴西市场数据"
+    }
+  },
+  "skillOverrides": {
+    "brapi": {
+      "displayName": "brapi",
+      "description": "使用哪些 brapi 数据以及如何解读"
+    }
+  }
+}

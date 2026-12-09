@@ -33,6 +33,12 @@ npx skills add brapi-dev/brapi-skills
 npx skills add brapi-dev/brapi-skills
 ```
 
+### Kimi
+
+No Kimi Work, digite `/`, escolha **Plugin Builder** e envie o link `https://github.com/brapi-dev/brapi-skills`. Depois, em **Plugins → Personal**, instale o brapi. No Kimi Code, use `/plugins install https://github.com/brapi-dev/brapi-skills`.
+
+O plugin conecta o servidor MCP da brapi e entra com a sua conta brapi pelo navegador.
+
 A skill é ativada quando a tarefa precisa de dados financeiros brasileiros ou de uma integração com a brapi.
 
 ## Use a skill publicada
